@@ -65,16 +65,20 @@ Both original publication targets passed 17 CTests and 10,240 + 48 PEX cases in 
 
 ## Credits and licenses
 
-EvilCreator — native optimization, integration and packaging.
-MaskedRPGFan — Addons Collection and original scripts.
-JaySerpa — base DAK.
-Biggie Boss — original quick plant/harvest fix credited by Addons Collection.
-Tsuda Kageyu — MinHook;
-Vyacheslav Patkov — HDE.
-CommonLibSSE contributors — the SDK.
+ - EvilCreator — native optimization, integration and packaging.
+ - MaskedRPGFan — Addons Collection and original scripts.
+ - JaySerpa — base DAK.
+ - Biggie Boss — original quick plant/harvest fix credited by Addons Collection.
+ - Tsuda Kageyu — MinHook.
+ - Vyacheslav Patkov — HDE.
+ - CommonLibSSE contributors — the SDK.
 
 The native plugin and original project tooling are distributed under **GPL-3.0-or-later** with the supplied [exceptions](EXCEPTIONS.md);see [COPYING.txt](COPYING.txt).
+
 The bundled CommonLib uses the same GPL license and exceptions; its historical MIT notice is retained for attribution, not as its current overall license. Dependencies retain their own notices.
+
 Original upstream scripts and translations retain authorship and applicable permissions.
+
 [LICENSES-3.3.0.txt](LICENSES-3.3.0.txt) preserves the final installer notices and translation credits.
+
 See [DEPENDENCIES.md](DEPENDENCIES.md).
