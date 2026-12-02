@@ -1,0 +1,10 @@
+flag hidden 0
+{
+  script
+  property
+}
+flag conditional 1
+{
+  variable
+  property
+}

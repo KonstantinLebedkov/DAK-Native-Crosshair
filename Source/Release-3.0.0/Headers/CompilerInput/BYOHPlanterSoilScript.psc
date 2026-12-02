@@ -1,0 +1,2 @@
+Scriptname BYOHPlanterSoilScript extends ObjectReference
+ObjectReference Property PlanterContainer Auto Hidden

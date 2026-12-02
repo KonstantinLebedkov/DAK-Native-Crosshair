@@ -1,0 +1,13 @@
+/build/
+/Notes/
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.pdb
+*.obj
+*.lib
+*.pex
+*.esp
+*.ess
+*.skse

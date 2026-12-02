@@ -1,0 +1,2 @@
+Scriptname BYOHPlanterContainerScript extends ObjectReference
+ObjectReference Property plantedFloraRef Auto Hidden

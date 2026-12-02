@@ -1,0 +1,14 @@
+[
+  {
+    "type": "attribute",
+    "source": "metadata.customFileName",
+    "key": "customFileName",
+    "value": "Optimization: Dynamic Activation Key - Native Crosshair"
+  },
+  {
+    "type": "attribute",
+    "source": "metadata.version",
+    "key": "version",
+    "value": "3.0.2"
+  }
+]
