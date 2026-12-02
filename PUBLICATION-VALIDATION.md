@@ -1,5 +1,9 @@
 # Source publication validation — 2026-12-02
 
+The corrected FOMOD packages retain version **3.3.0**. Only `fomod/ModuleConfig.xml` changed. See [INSTALLER-CORRECTION.md](INSTALLER-CORRECTION.md) for current checksums and regression evidence. The installer hashes in the historical section below identify the original rejected archives. The former FOMOD test used an inaccurate extender callback; its installation result is superseded by the corrected installed-adapter checks. Native/Papyrus/localization identity checks remain valid.
+
+## Historical source and payload verification
+
 Verified 3521 release-source identity entries and 158 native files against the final 3.3.0 source archive.
 
 Both DLL targets were successfully compiled from this public tree using its bundled headers and the same retained static CommonLib library as the publication build. A fresh SDK build was not performed. Neither compiled check DLL is committed.

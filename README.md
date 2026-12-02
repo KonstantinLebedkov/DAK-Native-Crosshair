@@ -1,5 +1,7 @@
 # DAK Addons Collection — Native Crosshair 3.3.0
 
+**Installer correction, same version 3.3.0:** the incorrect FOMOD FOSE prerequisite was removed. Both corrected packages keep their original names and native/game payload. The clean publication builder and regression checks are updated. See [INSTALLER-CORRECTION.md](INSTALLER-CORRECTION.md) for exact XML, reproduction and corrected archive hashes.
+
 Public sources for **Optimization: Dynamic Activation Key - Addons Collection (Native Crosshair)**, maintained by **EvilCreator**. Version **3.3.0** combines the current native implementation and Papyrus scripts with ten complete, reviewed localizations.
 
 | Release | Skyrim / SKSE64 | Native source |

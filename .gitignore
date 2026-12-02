@@ -1,5 +1,10 @@
 /build/
 /Notes/
+/Output/
+/Source/Installer-Fix-3.3.0/
+/Source/Release-2.2.0/Vortex/
+/Working/Installer-Fix-3.3.0/Baseline-*/
+/Working/Installer-Fix-3.3.0/VerifyFinal-*/
 __pycache__/
 *.pyc
 *.dll

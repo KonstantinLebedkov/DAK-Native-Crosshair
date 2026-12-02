@@ -90,7 +90,7 @@ def build(localization,completion):
   package['fomod/info.xml']=write_xml(info)
   config=E.Element('config',{'xmlns:xsi':'http://www.w3.org/2001/XMLSchema-instance','xsi:noNamespaceSchemaLocation':'http://qconsulting.ca/fo3/ModConfig5.0.xsd'})
   E.SubElement(config,'moduleName').text=label;E.SubElement(config,'moduleImage',path='fomod/header.png',showImage='true',showFade='false',height='150')
-  dependencies=E.SubElement(config,'moduleDependencies',operator='And');E.SubElement(dependencies,'gameDependency',version=runtime);E.SubElement(dependencies,'foseDependency',version=skse)
+  dependencies=E.SubElement(config,'moduleDependencies',operator='And');E.SubElement(dependencies,'gameDependency',version=runtime)
   required=E.SubElement(config,'requiredInstallFiles')
   game=sorted(k for k in package if not k.startswith(('fomod/','Notices/')) and k!='LICENSES.txt')
   assert len(game)==38
