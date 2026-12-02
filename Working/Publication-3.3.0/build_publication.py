@@ -77,7 +77,7 @@ def build(localization,completion):
  common['LICENSES.txt']=common['LICENSES.txt'].replace(b'3.2.0 publication package',b'3.3.0 publication package')
  packages=[]
  for runtime,skse,builddir in [('1.6.1170','2.2.8','P330-B1170'),('1.7.104','2.3.1','P330-B17104')]:
-  label=NAME+' - Skyrim '+runtime
+  label=NAME
   short=f'Native crosshair and planting-menu handling for DAK Addons Collection. Skyrim {runtime}, SKSE {skse}. New game required.'
   requirements=f'Requires Skyrim Special Edition {runtime} with all three DLCs, SKSE64 {skse}, Address Library for Skyrim {runtime}, Dynamic Activation Key, DAK MCM, and Addons Collection 2.3.0. New game required.'
   warning=('Version 3.3.0 has NOT been tested in-game on Skyrim 1.6.1170. Earlier testing for this runtime was limited to package 2.3.0. The current build passed offline address, hook, ABI and automated checks; these do not replace an in-game test.' if runtime=='1.6.1170' else 'The underlying 3.2.0 code has partial in-game validation on Skyrim 1.7.104. Full gameplay, save/load and performance validation remain incomplete; this publication DLL was rebuilt with explicit SKSE requirements.')

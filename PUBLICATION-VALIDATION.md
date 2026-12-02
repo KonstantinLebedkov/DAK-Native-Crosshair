@@ -1,5 +1,7 @@
 # Source publication validation — 2026-12-02
 
+See [RELEASE-PACKAGES.md](RELEASE-PACKAGES.md) for the current 3.3.0 installers, restored approved name and final asset hashes. Earlier installer hashes below are historical.
+
 The corrected FOMOD packages retain version **3.3.0**. Only `fomod/ModuleConfig.xml` changed. See [INSTALLER-CORRECTION.md](INSTALLER-CORRECTION.md) for current checksums and regression evidence. The installer hashes in the historical section below identify the original rejected archives. The former FOMOD test used an inaccurate extender callback; its installation result is superseded by the corrected installed-adapter checks. Native/Papyrus/localization identity checks remain valid.
 
 ## Historical source and payload verification

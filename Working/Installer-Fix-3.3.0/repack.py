@@ -4,7 +4,8 @@ import json,zipfile,hashlib,xml.etree.ElementTree as E
 W=Path(__file__).resolve().parent;M=W.parents[1];N=M/'Notes/Installer-Fix-3.3.0';S=M/'Source/Installer-Fix-3.3.0';O=M/'Output/Publication-3.3.0'
 for d in [N,S,O]:d.mkdir(parents=True,exist_ok=True)
 sha=lambda b:hashlib.sha256(b).hexdigest()
-changed_expected={'fomod/ModuleConfig.xml'}
+changed_expected={'fomod/ModuleConfig.xml','fomod/info.xml','vortex_override_instructions.json'}
+approved_name='Optimization - DAK AC (Native Crosshair)'
 reports=[]
 for runtime,skse in [('1.6.1170','2.2.8'),('1.7.104','2.3.1')]:
  old=M/f'Output/Publication-3.3.0/Optimization - DAK AC (Native Crosshair)-3.3.0-Skyrim-{runtime}.zip'
@@ -16,12 +17,16 @@ for runtime,skse in [('1.6.1170','2.2.8'),('1.7.104','2.3.1')]:
   original={n:z.read(n) for n in z.namelist()}
  package=dict(original)
  config=E.fromstring(package['fomod/ModuleConfig.xml']);deps=config.find('moduleDependencies');fose=deps.find('foseDependency');assert fose is not None and fose.attrib=={'version':skse};deps.remove(fose)
+ config.find('moduleName').text=approved_name
  assert deps.find('gameDependency').get('version')==runtime
  package['fomod/ModuleConfig.xml']=E.tostring(config,encoding='utf-8',xml_declaration=False)
  info=E.fromstring(package['fomod/info.xml']);version=info.find('Version');assert version.text==version.get('MachineVersion')=='3.3.0'
+ info.find('Name').text=approved_name;package['fomod/info.xml']=E.tostring(info,encoding='utf-8',xml_declaration=False)
  override=json.loads(package['vortex_override_instructions.json'])
  for item in override:
   if item.get('key')=='version':assert item['value']=='3.3.0'
+  if item.get('key') in ['customFileName','logicalFileName']:item['value']=approved_name
+ package['vortex_override_instructions.json']=json.dumps(override,ensure_ascii=False,indent=2).encode('utf-8')
  changed={k for k in package if package[k]!=original[k]};assert changed==changed_expected,changed
  expected=sorted(e.get('destination').replace('\\','/') for e in config.find('requiredInstallFiles'))
  assert len(expected)==38 and all(x.tag=='file' for x in config.find('requiredInstallFiles'))

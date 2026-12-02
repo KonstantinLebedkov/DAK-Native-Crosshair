@@ -5,6 +5,10 @@
 /Source/Release-2.2.0/Vortex/
 /Working/Installer-Fix-3.3.0/Baseline-*/
 /Working/Installer-Fix-3.3.0/VerifyFinal-*/
+/Source/Name-Fix-3.3.0/
+/Working/Name-Fix-3.3.0/VerifyFinal-*/
+/Working/Publication-3.3.0/VerifyFinal-*/
+/Working/Publication-3.3.0/Package-*/
 __pycache__/
 *.pyc
 *.dll

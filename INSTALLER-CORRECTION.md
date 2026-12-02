@@ -1,5 +1,7 @@
 # FOMOD correction — package version remains 3.3.0
 
+See [RELEASE-PACKAGES.md](RELEASE-PACKAGES.md) for the current 3.3.0 installers, restored approved name and final asset hashes. Earlier installer hashes below are historical.
+
 Only `fomod/ModuleConfig.xml` changed in each installer. The incorrect `foseDependency` node was removed; the minimum game version, native DLL SKSE requirements, descriptions and all 38 game files remain unchanged. In the installed Vortex 2.10.1 adapter, `getExtenderVersion` returns the game version. The former test supplied the SKSE version directly and therefore missed the prerequisite rejection.
 
 The regular publication builder now omits the incorrect node. Exact final XML and metadata are under `Working/Installer-Fix-3.3.0/Metadata/<runtime>`. The corrective repacker and corrected regression checks are alongside them. The canonical `Working/Publication-3.3.0/verify_installer.cjs` now models the adapter's game-version behavior and rejects error instructions or any extender query. The additional regression harness below executes the actual installed adapter body and checks the original failure and the older-game negative control.

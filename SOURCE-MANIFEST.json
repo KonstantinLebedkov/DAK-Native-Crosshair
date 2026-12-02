@@ -17597,9 +17597,9 @@
       "sha256": "23e902b065f2ea0308572b53de98e756f0bc5ce5a7cf70b3cdb3a6b7a2e4e180"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Publication-3.3.0/build_publication.py",
-      "sha256": "94a2836608da4de3284c9ea94fc957d45057324c1f654349708efad5b8c7a7f0"
+      "sha256": "3184a6c8016b885a0b96e36072683d75f6963be1c38fbc84bbc22243ac61c3c8"
     },
     {
       "archiveVersion": "3.3.0-installer-correction",
@@ -17612,9 +17612,9 @@
       "sha256": "d9cca00193f10c266f8a01d61b900011362c883f127d4e56131ba8c717080b8c"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/repack.py",
-      "sha256": "58d9f7615e087307ce682811bd50c55ad095600024bb19f6955aa99e54fb6e66"
+      "sha256": "bbe24c8a042d4f791b62f29a2453ab21be931e40e4d8a15ec7890381e919ef19"
     },
     {
       "archiveVersion": "3.3.0-installer-correction",
@@ -17622,39 +17622,49 @@
       "sha256": "e9a74c4d0b3cbb74f110d03618542c30db762e78b0ae33b01a3d0d0b3a82501b"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/verify_metadata.cjs",
-      "sha256": "19c8e924940cc8709f16cdb80a6ff8ec0af71c4039e1d5e7b30813bd92268e86"
+      "sha256": "4324fc0f403bcb6a31dd5b04d115065384f9bfb36d3788e1538ad97e612aa842"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/Metadata/1.6.1170/vortex_override_instructions.json",
-      "sha256": "42cd40874d3e301c3c9287ec48f799c32b2b6cceaff97ccd758454151c3bf74c"
+      "sha256": "fbd1afc0c091c5198409b044d28ce6e885a5300875b848a342035bb671fe8a6e"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/Metadata/1.7.104/vortex_override_instructions.json",
-      "sha256": "ec84291936226ef6758b98e3b3de65a47fbb6d616fc2d67b044143d5e60d5e4b"
+      "sha256": "dc94b4045d0c3ae8c19e4ac949191b8041e7908264df0fbd1100f2380f9b7343"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/Metadata/1.7.104/fomod/info.xml",
-      "sha256": "4a058a758e4a5bf1b441b3347fbd2a55aa3b08c5a8a05400de338ae991b6292b"
+      "sha256": "8cb866b2f0fe43dc0e73f87e80106b8ceb5b92e1e1ae0a44aab596942aeb9b65"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/Metadata/1.7.104/fomod/ModuleConfig.xml",
-      "sha256": "451ac90944e86d94257847619e758d4e5bce30d96a884ab7aaf310479b06e3b6"
+      "sha256": "0394c02060652f82a2df134078dbf69e0488de3d91edc3349928d7104c3830d6"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/Metadata/1.6.1170/fomod/info.xml",
-      "sha256": "3ec381879c0b0b196f65508cecca907acdec705a799f5939ee5b7fde9c57a2da"
+      "sha256": "5f1bc8055dacf7f412a51993f514d20d001547dc83726cde3bfbd3422ccf631f"
     },
     {
-      "archiveVersion": "3.3.0-installer-correction",
+      "archiveVersion": "3.3.0-approved-name-correction",
       "path": "Working/Installer-Fix-3.3.0/Metadata/1.6.1170/fomod/ModuleConfig.xml",
-      "sha256": "4ac8df2930808107ad98cbf1f5016f642f24f8795dd2aaad5e224c5641bc9e38"
+      "sha256": "ac7f68aeb9a5cb022ee8d950d6f3c2abdba68f1c27e31236050259f74e9a0a17"
+    },
+    {
+      "archiveVersion": "3.3.0-approved-name-correction",
+      "path": "Working/Name-Fix-3.3.0/repack.py",
+      "sha256": "50d731a62b0e06a8b473dda0f94175e058725c67c88b9b6840d9e2459a7c0d62"
+    },
+    {
+      "archiveVersion": "3.3.0-approved-name-correction",
+      "path": "Working/Name-Fix-3.3.0/verify_metadata.cjs",
+      "sha256": "70e704935e3d373883b14a301ad37d85d9cea7489b2619896694a9ec17540a7a"
     }
   ]
 }

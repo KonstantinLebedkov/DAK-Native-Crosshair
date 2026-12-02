@@ -24,7 +24,7 @@ async function run(activities=[],modify){
  assert(!final.some(x=>x.type==='copy'&&/fomod|override|LICENSES/i.test(x.destination)));return{attrs,final};
 }
 (async()=>{
- const current=await run();assert.equal(current.attrs.customFileName,'Optimization - DAK AC (Native Crosshair) - Skyrim '+runtime);assert.equal(current.attrs.version,'3.3.0');assert.equal(current.attrs.author,'EvilCreator');assert.equal(current.attrs.category,'95');assert.equal(current.attrs.installerChoices.type,'fomod');assert.equal(current.final.filter(x=>x.type==='copy').length,38);
+ const current=await run();assert.equal(current.attrs.customFileName,'Optimization - DAK AC (Native Crosshair)');assert.equal(current.attrs.logicalFileName,'Optimization - DAK AC (Native Crosshair)');assert.equal(current.attrs.version,'3.3.0');assert.equal(current.attrs.author,'EvilCreator');assert.equal(current.attrs.category,'95');assert.equal(current.attrs.installerChoices.type,'fomod');assert.equal(current.final.filter(x=>x.type==='copy').length,38);
  assert(current.attrs.description.includes(runtime));assert(current.attrs.description.includes(runtime==='1.6.1170'?'2.2.8':'2.3.1'));
  if(runtime==='1.6.1170')assert(current.attrs.description.includes('3.3.0 has NOT been tested in-game'));
  assert.deepEqual(Buffer.from(current.attrs.pictureUrl.split(',')[1],'base64'),fs.readFileSync(path.join(root,'fomod/header.png')));
